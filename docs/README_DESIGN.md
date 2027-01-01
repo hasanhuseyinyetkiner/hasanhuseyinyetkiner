@@ -15,7 +15,7 @@ Each product is a single-operator local MVP; existing screenshots are synthetic 
 
 ## Visual direction
 
-Use short, direct headings, a compact logo, two meaningful badges, an authentic screen early, and an architecture diagram grounded in code. Keep documentation and limitation links close to the implementation evidence. Existing accent colors distinguish the products. The profile now leads with devices and tooling, highlights two applied systems experiments, and links to the remaining experiments without giving each a full promotional card.
+Use short, direct headings, a compact logo, two meaningful badges, an authentic screen early, and an architecture diagram grounded in code. Keep documentation and limitation links close to the implementation evidence. Existing accent colors distinguish the products. Since January 2027 the profile is a showcase of the five products: a short overview table, HR Policy Copilot at full width, and the other four in a two-by-two grid. Each entry states who it is for, what it does and where its evidence or limits are.
 
 The earlier profile cards remain available as static SVG assets; they are not used by the current profile README. Regenerate them from the profile repository root with `python scripts/generate_cards.py` if needed. Product screenshots use existing light/dark pairs where available.
 
